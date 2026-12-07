@@ -16,8 +16,8 @@ Projet : noyau de calcul « Factures & Devis ».
 | 2 Numeros              | Fait                             |          |
 | 3 Lettres              | Fait                             |          |
 | 4 Devis                | Fait                             |          |
-| 5 Affichage et lecture | Fait                             |          |
+| 5 Affichage et lecture | Non                              |          |
 
 ## Declaration
 
-Epreuve individuelle. Aucune aide humaine ni outil d'IA utilises : oui.
+Epreuve individuelle. Aucune aide humaine ni outil d'IA utilises :
